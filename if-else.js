@@ -1,6 +1,6 @@
-let idade = 16
-if (idade < 18) {
-    console.log ("Não permitido comprar de bebidas alcoolicas")
+let age = 16
+if (age < 21) {
+    console.log ("You-re not allowed to buy drink")
 } else {
-    console.log ("Pode seguir com a compra")
+    console.log ("You can continue")
 }
